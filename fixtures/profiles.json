@@ -1,0 +1,90 @@
+{
+  "boards": {
+    "L2": {
+      "slots": 2,
+      "boot": "4.1",
+      "revert": "local"
+    },
+    "L1": {
+      "slots": 1,
+      "boot": "2.7",
+      "revert": "garage"
+    }
+  },
+  "packages": {
+    "r41": {
+      "boards": [
+        "L2"
+      ],
+      "minimumBoot": "4.0",
+      "parts": [
+        "p0",
+        "p1"
+      ],
+      "wire": "v2"
+    },
+    "r40-recovery": {
+      "boards": [
+        "L1"
+      ],
+      "minimumBoot": "2.6",
+      "parts": [
+        "p0",
+        "p1",
+        "p2"
+      ],
+      "wire": "v1"
+    }
+  },
+  "vehicles": {
+    "van-12": {
+      "line": "west",
+      "board": "L2"
+    },
+    "van-14": {
+      "line": "west",
+      "board": "L1"
+    },
+    "van-21": {
+      "line": "east",
+      "board": "L2"
+    },
+    "van-31": {
+      "line": "west",
+      "board": "L2"
+    }
+  },
+  "service": {
+    "shifts": [
+      {
+        "id": "morning",
+        "interval": [
+          20000,
+          125000
+        ],
+        "minByLine": {
+          "west": 2,
+          "east": 1
+        }
+      },
+      {
+        "id": "midday",
+        "interval": [
+          125000,
+          240000
+        ],
+        "minByLine": {
+          "west": 1,
+          "east": 1
+        }
+      }
+    ],
+    "garageSlots": [
+      [
+        110000,
+        130000
+      ]
+    ],
+    "bytesPerWindow": 1800
+  }
+}

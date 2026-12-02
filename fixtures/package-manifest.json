@@ -1,0 +1,31 @@
+{
+  "r41": {
+    "p0": {
+      "file": "fixtures/packages/r41/p0.txt",
+      "bytes": 23,
+      "sha256": "0cad9dbbb09bc605be99b3c1fe2664287289e8926422fba236475a2ae0c764be"
+    },
+    "p1": {
+      "file": "fixtures/packages/r41/p1.txt",
+      "bytes": 23,
+      "sha256": "3611b49816f4e24cea8d323d1da0f35c9a312e919e39d4a6ce837b3e0a9102bb"
+    }
+  },
+  "r40-recovery": {
+    "p0": {
+      "file": "fixtures/packages/r40-recovery/p0.txt",
+      "bytes": 32,
+      "sha256": "628438cd43a56caa8aa96c532bdde9355fe8488f8a64e2d37a24a5cd50dacf49"
+    },
+    "p1": {
+      "file": "fixtures/packages/r40-recovery/p1.txt",
+      "bytes": 32,
+      "sha256": "d569202e26dd5b55501a289f63c23bd2f6da21b82c64587218c34f9a3d582c08"
+    },
+    "p2": {
+      "file": "fixtures/packages/r40-recovery/p2.txt",
+      "bytes": 32,
+      "sha256": "6011e93dd21d019c956db7a0034689de0804931480246aea6ddeddfda94370ce"
+    }
+  }
+}
