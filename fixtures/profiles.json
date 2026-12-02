@@ -52,6 +52,15 @@
     "van-31": {
       "line": "west",
       "board": "L2"
+    },
+    "van-33": {
+      "line": null,
+      "board": "L2",
+      "eligibleSubstitute": [
+        "west",
+        "east"
+      ],
+      "readyAtMs": 79000
     }
   },
   "service": {

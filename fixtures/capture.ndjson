@@ -3,5 +3,6 @@
 {"deliveryId":"d04","receivedAtMs":56000,"frame":{"source":"van-31","boot":"v1","seq":14,"kind":"telemetry","observedAtMs":56000,"payload":{"line":"west","wire":"v1","period":[47000,56000]}}}
 {"deliveryId":"d03","receivedAtMs":71000,"frame":{"source":"van-12","boot":"a2","seq":1,"kind":"trial-boot","observedAtMs":49000,"payload":{"package":"r41","slot":"B","selfCheck":"pending","attempt":"a-12"}}}
 {"deliveryId":"d06","receivedAtMs":77000,"frame":{"source":"fleet-desk","boot":"desk","seq":3,"kind":"cohort-request","observedAtMs":77000,"payload":{"package":"r40-recovery","candidates":["van-14"],"window":[80000,108000]}}}
+{"deliveryId":"d07","receivedAtMs":78000,"frame":{"source":"fleet-desk","boot":"desk","seq":4,"kind":"cohort-request","observedAtMs":78000,"payload":{"package":"r41","candidates":["van-31"],"window":[81000,112000]}}}
 {"deliveryId":"d05","receivedAtMs":98000,"frame":{"source":"van-14","boot":"e1","seq":17,"kind":"telemetry","observedAtMs":61000,"payload":{"line":"west","wire":"v1","period":[50000,61000]}}}
 {"deliveryId":"retry-d01","receivedAtMs":103000,"frame":{"source":"van-12","boot":"a2","seq":1,"kind":"trial-boot","observedAtMs":49000,"payload":{"package":"r41","slot":"B","selfCheck":"pending","attempt":"a-12"}}}
