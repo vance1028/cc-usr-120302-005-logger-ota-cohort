@@ -1,0 +1,5 @@
+{
+  "alg": "Ed25519",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAowlwwmI6S3JNWbzLT3+Gi5S1q84EX+DpLdlD7qJNqXM=\n-----END PUBLIC KEY-----\n",
+  "privateKey": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMVWvNLGiO91StZ4ey/DnwV+lB7gETPU07ugNOmVSUB5\n-----END PRIVATE KEY-----\n"
+}

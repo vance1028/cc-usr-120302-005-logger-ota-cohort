@@ -1,0 +1,106 @@
+{
+  "packages": {
+    "r41": {
+      "packageId": "r41",
+      "boards": [
+        "L2"
+      ],
+      "minimumBoot": "4.0",
+      "wire": "v2",
+      "parts": {
+        "p0": {
+          "file": "fixtures/packages/r41/p0.txt",
+          "bytes": 23,
+          "sha256": "0cad9dbbb09bc605be99b3c1fe2664287289e8926422fba236475a2ae0c764be"
+        },
+        "p1": {
+          "file": "fixtures/packages/r41/p1.txt",
+          "bytes": 23,
+          "sha256": "3611b49816f4e24cea8d323d1da0f35c9a312e919e39d4a6ce837b3e0a9102bb"
+        }
+      },
+      "registeredAt": null,
+      "signature": "G5sMMk6Y6wteStYof8Ge90Ksmk1HPj3S1Klp3UUj8uVRrrcj5ZJUCsKklcNiQgbK5sdPTJs/JFM+OhPn27uPDQ==",
+      "signedAt": 1796287450143
+    },
+    "r40-recovery": {
+      "packageId": "r40-recovery",
+      "boards": [
+        "L1"
+      ],
+      "minimumBoot": "2.6",
+      "wire": "v1",
+      "parts": {
+        "p0": {
+          "file": "fixtures/packages/r40-recovery/p0.txt",
+          "bytes": 32,
+          "sha256": "628438cd43a56caa8aa96c532bdde9355fe8488f8a64e2d37a24a5cd50dacf49"
+        },
+        "p1": {
+          "file": "fixtures/packages/r40-recovery/p1.txt",
+          "bytes": 32,
+          "sha256": "d569202e26dd5b55501a289f63c23bd2f6da21b82c64587218c34f9a3d582c08"
+        },
+        "p2": {
+          "file": "fixtures/packages/r40-recovery/p2.txt",
+          "bytes": 32,
+          "sha256": "6011e93dd21d019c956db7a0034689de0804931480246aea6ddeddfda94370ce"
+        }
+      },
+      "registeredAt": null,
+      "signature": "/MTd6qpQHcV2pMw7YmLU/ZVkmzDC1LEo2P49fw2ODXaKlkRBNiKsl499RUSSnGF55BZUrS1/8JfyUrmOpjpqDA==",
+      "signedAt": 1796287450225
+    },
+    "r39": {
+      "packageId": "r39",
+      "boards": [
+        "L1"
+      ],
+      "minimumBoot": "2.6",
+      "wire": "v1",
+      "parts": {
+        "p0": {
+          "file": "fixtures/packages/r39/p0.txt",
+          "bytes": 23,
+          "sha256": "c944a966b5ec39b559c2ecade97c813be176fb24655e6a9de3b5cae3e067e296"
+        },
+        "p1": {
+          "file": "fixtures/packages/r39/p1.txt",
+          "bytes": 23,
+          "sha256": "128a919bd41c78fec37e046ba2d08c4f6b0120b3e51af5d854b5416a21cc9633"
+        },
+        "p2": {
+          "file": "fixtures/packages/r39/p2.txt",
+          "bytes": 23,
+          "sha256": "54b26070db09a3d290594558423d3742e9c2bbf3ad034ee742ed0570008fa47d"
+        }
+      },
+      "registeredAt": null,
+      "signature": "SZLkslvG/J28lWt/ZXuK7RQZf2zWxnDxThHdiz+MgV9j6dNfmImW63Svuqayu3kAFM98W0U8dguCA2rHpvXEDg==",
+      "signedAt": 1796287450317
+    },
+    "r40": {
+      "packageId": "r40",
+      "boards": [
+        "L2"
+      ],
+      "minimumBoot": "4.0",
+      "wire": "v1",
+      "parts": {
+        "p0": {
+          "file": "fixtures/packages/r40/p0.txt",
+          "bytes": 23,
+          "sha256": "9885a071d44e0bb3afb4cc5b5842e79753102ae802ce854010eaf9ba7c30fa4e"
+        },
+        "p1": {
+          "file": "fixtures/packages/r40/p1.txt",
+          "bytes": 23,
+          "sha256": "14b45d9de6b1473a633c57bba860498f2259b7285fb9a3e810a82bf5aabdaf9e"
+        }
+      },
+      "registeredAt": null,
+      "signature": "8m3pncaVBTBx9ihHBfYTK3eG2ob6X/tF2s2Kg8SnD2M++8kcM+7ckjd7XmRRvwkWhUQ7Nv1SmOJ6fth5xSd/Cg==",
+      "signedAt": 1796287450515
+    }
+  }
+}

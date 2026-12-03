@@ -11,6 +11,18 @@
       "sha256": "3611b49816f4e24cea8d323d1da0f35c9a312e919e39d4a6ce837b3e0a9102bb"
     }
   },
+  "r40": {
+    "p0": {
+      "file": "fixtures/packages/r40/p0.txt",
+      "bytes": 23,
+      "sha256": "9885a071d44e0bb3afb4cc5b5842e79753102ae802ce854010eaf9ba7c30fa4e"
+    },
+    "p1": {
+      "file": "fixtures/packages/r40/p1.txt",
+      "bytes": 23,
+      "sha256": "14b45d9de6b1473a633c57bba860498f2259b7285fb9a3e810a82bf5aabdaf9e"
+    }
+  },
   "r40-recovery": {
     "p0": {
       "file": "fixtures/packages/r40-recovery/p0.txt",
@@ -26,6 +38,23 @@
       "file": "fixtures/packages/r40-recovery/p2.txt",
       "bytes": 32,
       "sha256": "6011e93dd21d019c956db7a0034689de0804931480246aea6ddeddfda94370ce"
+    }
+  },
+  "r39": {
+    "p0": {
+      "file": "fixtures/packages/r39/p0.txt",
+      "bytes": 23,
+      "sha256": "c944a966b5ec39b559c2ecade97c813be176fb24655e6a9de3b5cae3e067e296"
+    },
+    "p1": {
+      "file": "fixtures/packages/r39/p1.txt",
+      "bytes": 23,
+      "sha256": "128a919bd41c78fec37e046ba2d08c4f6b0120b3e51af5d854b5416a21cc9633"
+    },
+    "p2": {
+      "file": "fixtures/packages/r39/p2.txt",
+      "bytes": 23,
+      "sha256": "54b26070db09a3d290594558423d3742e9c2bbf3ad034ee742ed0570008fa47d"
     }
   }
 }

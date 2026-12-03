@@ -1,0 +1,423 @@
+{
+  "rebuiltAt": 1796286609190,
+  "state": {
+    "initialized": true,
+    "profiles": {
+      "boards": {
+        "L2": {
+          "slots": 2,
+          "boot": "4.1",
+          "revert": "local"
+        },
+        "L1": {
+          "slots": 1,
+          "boot": "2.7",
+          "revert": "garage"
+        }
+      },
+      "baselines": {
+        "L2": "r40",
+        "L1": "r39"
+      },
+      "packages": {
+        "r41": {
+          "boards": [
+            "L2"
+          ],
+          "minimumBoot": "4.0",
+          "parts": [
+            "p0",
+            "p1"
+          ],
+          "wire": "v2"
+        },
+        "r40": {
+          "boards": [
+            "L2"
+          ],
+          "minimumBoot": "4.0",
+          "parts": [
+            "p0",
+            "p1"
+          ],
+          "wire": "v1"
+        },
+        "r40-recovery": {
+          "boards": [
+            "L1"
+          ],
+          "minimumBoot": "2.6",
+          "parts": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "wire": "v1"
+        },
+        "r39": {
+          "boards": [
+            "L1"
+          ],
+          "minimumBoot": "2.6",
+          "parts": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "wire": "v1"
+        }
+      },
+      "vehicles": {
+        "van-12": {
+          "line": "west",
+          "board": "L2"
+        },
+        "van-14": {
+          "line": "west",
+          "board": "L1"
+        },
+        "van-21": {
+          "line": "east",
+          "board": "L2"
+        },
+        "van-31": {
+          "line": "west",
+          "board": "L2"
+        },
+        "van-33": {
+          "line": null,
+          "board": "L2",
+          "eligibleSubstitute": [
+            "west",
+            "east"
+          ],
+          "readyAtMs": 79000
+        }
+      },
+      "service": {
+        "shifts": [
+          {
+            "id": "morning",
+            "interval": [
+              20000,
+              125000
+            ],
+            "minByLine": {
+              "west": 2,
+              "east": 1
+            }
+          },
+          {
+            "id": "midday",
+            "interval": [
+              125000,
+              240000
+            ],
+            "minByLine": {
+              "west": 1,
+              "east": 1
+            }
+          }
+        ],
+        "garageSlots": [
+          [
+            110000,
+            130000
+          ]
+        ],
+        "bytesPerWindow": 1800,
+        "backfillLagMs": 10000
+      }
+    },
+    "profilesSnapshot": {
+      "boards": {
+        "L2": {
+          "slots": 2,
+          "boot": "4.1",
+          "revert": "local"
+        },
+        "L1": {
+          "slots": 1,
+          "boot": "2.7",
+          "revert": "garage"
+        }
+      },
+      "baselines": {
+        "L2": "r40",
+        "L1": "r39"
+      },
+      "packages": {
+        "r41": {
+          "boards": [
+            "L2"
+          ],
+          "minimumBoot": "4.0",
+          "parts": [
+            "p0",
+            "p1"
+          ],
+          "wire": "v2"
+        },
+        "r40": {
+          "boards": [
+            "L2"
+          ],
+          "minimumBoot": "4.0",
+          "parts": [
+            "p0",
+            "p1"
+          ],
+          "wire": "v1"
+        },
+        "r40-recovery": {
+          "boards": [
+            "L1"
+          ],
+          "minimumBoot": "2.6",
+          "parts": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "wire": "v1"
+        },
+        "r39": {
+          "boards": [
+            "L1"
+          ],
+          "minimumBoot": "2.6",
+          "parts": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "wire": "v1"
+        }
+      },
+      "vehicles": {
+        "van-12": {
+          "line": "west",
+          "board": "L2"
+        },
+        "van-14": {
+          "line": "west",
+          "board": "L1"
+        },
+        "van-21": {
+          "line": "east",
+          "board": "L2"
+        },
+        "van-31": {
+          "line": "west",
+          "board": "L2"
+        },
+        "van-33": {
+          "line": null,
+          "board": "L2",
+          "eligibleSubstitute": [
+            "west",
+            "east"
+          ],
+          "readyAtMs": 79000
+        }
+      },
+      "service": {
+        "shifts": [
+          {
+            "id": "morning",
+            "interval": [
+              20000,
+              125000
+            ],
+            "minByLine": {
+              "west": 2,
+              "east": 1
+            }
+          },
+          {
+            "id": "midday",
+            "interval": [
+              125000,
+              240000
+            ],
+            "minByLine": {
+              "west": 1,
+              "east": 1
+            }
+          }
+        ],
+        "garageSlots": [
+          [
+            110000,
+            130000
+          ]
+        ],
+        "bytesPerWindow": 1800,
+        "backfillLagMs": 10000
+      }
+    },
+    "devices": {
+      "van-12": {
+        "vehicleId": "van-12",
+        "line": "west",
+        "board": "L2",
+        "slotsTotal": 2,
+        "revertMode": "local",
+        "bootVersion": "4.1",
+        "activeVersion": "r40",
+        "activeSlot": "A",
+        "bootId": "boot-van-12-0",
+        "bricked": false,
+        "pendingCohort": null,
+        "assignedLine": null,
+        "slots": {
+          "A": {
+            "packageId": "r40",
+            "state": "active",
+            "writtenAt": 10000,
+            "attemptId": null
+          }
+        },
+        "attempts": {}
+      },
+      "van-14": {
+        "vehicleId": "van-14",
+        "line": "west",
+        "board": "L1",
+        "slotsTotal": 1,
+        "revertMode": "garage",
+        "bootVersion": "2.7",
+        "activeVersion": "r39",
+        "activeSlot": "A",
+        "bootId": "boot-van-14-0",
+        "bricked": false,
+        "pendingCohort": null,
+        "assignedLine": null,
+        "slots": {
+          "A": {
+            "packageId": "r39",
+            "state": "active",
+            "writtenAt": 10000,
+            "attemptId": null
+          }
+        },
+        "attempts": {}
+      },
+      "van-21": {
+        "vehicleId": "van-21",
+        "line": "east",
+        "board": "L2",
+        "slotsTotal": 2,
+        "revertMode": "local",
+        "bootVersion": "4.1",
+        "activeVersion": "r40",
+        "activeSlot": "A",
+        "bootId": "boot-van-21-0",
+        "bricked": false,
+        "pendingCohort": null,
+        "assignedLine": null,
+        "slots": {
+          "A": {
+            "packageId": "r40",
+            "state": "active",
+            "writtenAt": 10000,
+            "attemptId": null
+          }
+        },
+        "attempts": {}
+      },
+      "van-31": {
+        "vehicleId": "van-31",
+        "line": "west",
+        "board": "L2",
+        "slotsTotal": 2,
+        "revertMode": "local",
+        "bootVersion": "4.1",
+        "activeVersion": "r40",
+        "activeSlot": "A",
+        "bootId": "boot-van-31-0",
+        "bricked": false,
+        "pendingCohort": "cohort-05f1030218",
+        "assignedLine": null,
+        "slots": {
+          "A": {
+            "packageId": "r40",
+            "state": "active",
+            "writtenAt": 10000,
+            "attemptId": null
+          }
+        },
+        "attempts": {
+          "att-0deb1eb14d": {
+            "attemptId": "att-0deb1eb14d",
+            "cohortId": "cohort-05f1030218",
+            "packageId": "r41",
+            "status": "queued",
+            "partsTotal": 2,
+            "partsHeld": [],
+            "bytesHeld": 0,
+            "slot": null,
+            "installedAt": null,
+            "confirmedAt": null,
+            "selfCheck": null,
+            "bootId": null,
+            "resultUnknown": false
+          }
+        }
+      },
+      "van-33": {
+        "vehicleId": "van-33",
+        "line": null,
+        "board": "L2",
+        "slotsTotal": 2,
+        "revertMode": "local",
+        "bootVersion": "4.1",
+        "activeVersion": "r40",
+        "activeSlot": "A",
+        "bootId": "boot-van-33-0",
+        "bricked": false,
+        "pendingCohort": null,
+        "assignedLine": null,
+        "slots": {
+          "A": {
+            "packageId": "r40",
+            "state": "active",
+            "writtenAt": 10000,
+            "attemptId": null
+          }
+        },
+        "attempts": {}
+      }
+    },
+    "cohorts": {
+      "cohort-05f1030218": {
+        "cohortId": "cohort-05f1030218",
+        "packageId": "r41",
+        "window": [
+          150000,
+          200000
+        ],
+        "trafficBudgetBytes": 1800,
+        "vehicles": [
+          "van-31"
+        ],
+        "status": "open",
+        "createdAt": 150000,
+        "attempts": {
+          "van-31": "att-0deb1eb14d"
+        },
+        "attemptIds": {
+          "van-31": "att-0deb1eb14d"
+        },
+        "partsTotal": {
+          "van-31": 2
+        }
+      }
+    },
+    "recovery": {
+      "queue": [],
+      "garage": []
+    },
+    "substitutes": []
+  }
+}

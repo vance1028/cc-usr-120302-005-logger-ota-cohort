@@ -11,3 +11,16 @@
 | `download-progress` | `attempt`、`package`、`parts` |
 | `telemetry` | `line`、`period`、`wire` |
 | `trial-boot` | `attempt`、`package`、`selfCheck`、`slot` |
+
+## 被升级系统消费的方式
+
+`bin/ota.mjs ingest-capture <ndjson>` 把采集原件摄入消费者：
+
+- 非遥测消息（批次请求、下载回报、试启动）登记为 `ignored`，不进遥测流；
+- `telemetry` 帧按 `wire` 归一化（`v1`/`v2` 同入口识别），按接收滞后判定 realtime/backfill；
+- 帧身份是 `source`/`boot`/`seq`，重传换 `deliveryId` 时只去重不重复入账；
+- 同一文件可反复复放，第二次摄入全部命中去重，适合验证控制端重启后的幂等行为。
+
+设备侧自行发射的演练帧走 `emit`，其 `bootId` 取设备当前活动启动标识，
+因此升级前后、回退或现场恢复后的遥测都能追溯到具体启动。
+
